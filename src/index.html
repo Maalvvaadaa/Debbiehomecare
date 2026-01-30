@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stevi Haven Care</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+      };
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      body {
+        font-family: "Poppins", sans-serif;
+      }
+    </style>
+  </head>
+
+  <body class="bg-gray-50 text-gray-800 transition-colors duration-300">
+    <!-- NAVBAR -->
+    <header class="bg-white dark:bg-gray-900 shadow fixed w-full z-50">
+      <div
+        class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center"
+      >
+        <h1 class="text-xl font-bold text-blue-700 dark:text-blue-400">
+          Stevi Haven Care
+        </h1>
+
+        <div class="flex items-center gap-4">
+          <!-- THEME BUTTON -->
+          <button
+            id="themeToggle"
+            class="bg-blue-700 dark:bg-gray-700 text-gray-800 dark:text-white px-4 py-2 rounded-full transition"
+          >
+            🌙
+          </button>
+
+          <a
+            href="https://wa.me/2349045486664"
+            target="_blank"
+            class="bg-green-500 text-white px-5 py-2 rounded-full hover:bg-green-600 transition"
+          >
+            WhatsApp
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section
+      class="pt-28 pb-20 bg-gradient-to-br from-blue-50 to-white dark:from-gray-900 dark:to-gray-800"
+    >
+      <div
+        class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center"
+      >
+        <div>
+          <h1 class="text-4xl md:text-5xl font-bold mb-4 dark:text-white">
+            Care, Comfort & Trust
+          </h1>
+          <p class="text-lg text-gray-600 dark:text-gray-300 mb-6">
+            Professional home care support for individuals and families in
+            Lagos.
+          </p>
+          <a
+            href="https://wa.me/2349045486664"
+            target="_blank"
+            class="inline-block bg-blue-600 text-white px-8 py-3 rounded-lg hover:bg-blue-700 transition"
+          >
+            Chat with Us on WhatsApp
+          </a>
+        </div>
+
+        <img
+          id="heroImage"
+          src="https://images.unsplash.com/photo-1607746882042-944635dfe10e"
+          class="rounded-xl shadow-lg opacity-0 translate-y-10 transition-all duration-1000"
+          alt="Caregiver"
+        />
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="py-20 bg-white dark:bg-gray-900">
+      <div class="max-w-6xl mx-auto px-6 text-center">
+        <h2 class="text-3xl font-bold mb-6 dark:text-white">About Us</h2>
+        <p class="text-gray-600 dark:text-gray-300 max-w-3xl mx-auto">
+          Stevi Haven Care provides compassionate home and support care
+          services. Our services are supervised by a Registered Nurse to ensure
+          safety, dignity, and quality care.
+        </p>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="py-20 bg-gray-100 dark:bg-gray-800">
+      <div class="max-w-7xl mx-auto px-6">
+        <h2 class="text-3xl font-bold text-center mb-12 dark:text-white">
+          Our Services
+        </h2>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div class="bg-white dark:bg-gray-900 p-6 rounded-xl shadow">
+            <h3 class="font-semibold mb-2 dark:text-white">Daytime Care</h3>
+            <p class="text-gray-600 dark:text-gray-300">
+              Reliable daytime support.
+            </p>
+          </div>
+
+          <div class="bg-white dark:bg-gray-900 p-6 rounded-xl shadow">
+            <h3 class="font-semibold mb-2 dark:text-white">Night Care</h3>
+            <p class="text-gray-600 dark:text-gray-300">
+              Overnight supervision.
+            </p>
+          </div>
+
+          <div class="bg-white dark:bg-gray-900 p-6 rounded-xl shadow">
+            <h3 class="font-semibold mb-2 dark:text-white">Live-in Care</h3>
+            <p class="text-gray-600 dark:text-gray-300">24/7 support.</p>
+          </div>
+
+          <div class="bg-white dark:bg-gray-900 p-6 rounded-xl shadow">
+            <h3 class="font-semibold mb-2 dark:text-white">Companion Care</h3>
+            <p class="text-gray-600 dark:text-gray-300">
+              Emotional and social care.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py-20 bg-blue-700 text-white text-center">
+      <h2 class="text-3xl font-bold mb-4">Need care support?</h2>
+      <p class="mb-10">We’re here to help. Reach out to us anytime.</p>
+
+      <div class="flex flex-col md:flex-row justify-center items-center gap-8">
+        <!-- EMAIL -->
+        <div class="flex items-center gap-3">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="w-6 h-6"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M3 8l9 6 9-6M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
+            />
+          </svg>
+          <span>stevihavencare@gmail.com</span>
+        </div>
+
+        <!-- WHATSAPP -->
+        <a
+          href="https://wa.me/2349045486664"
+          target="_blank"
+          class="flex items-center gap-3 hover:text-green-300 transition"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="w-6 h-6 fill-current"
+            viewBox="0 0 24 24"
+          >
+            <path
+              d="M20.52 3.48A11.79 11.79 0 0012.05 0C5.43 0 .1 5.33.1 11.94c0 2.1.55 4.15 1.6 5.97L0 24l6.27-1.64a11.9 11.9 0 005.78 1.47h.01c6.62 0 11.94-5.33 11.94-11.94 0-3.19-1.25-6.18-3.48-8.41zM12.05 21.5a9.52 9.52 0 01-4.86-1.34l-.35-.2-3.72.97.99-3.63-.23-.37a9.52 9.52 0 0114.62-11.5 9.5 9.5 0 01-6.45 16.07zm5.21-7.13c-.28-.14-1.66-.82-1.92-.91-.26-.1-.45-.14-.63.14-.19.28-.72.9-.88 1.08-.16.19-.32.21-.6.07-.28-.14-1.18-.43-2.25-1.37-.83-.74-1.39-1.65-1.55-1.93-.16-.28-.02-.43.12-.57.13-.13.28-.32.42-.49.14-.16.19-.28.28-.47.1-.19.05-.35-.02-.49-.07-.14-.63-1.52-.87-2.08-.23-.55-.46-.47-.63-.48h-.54c-.19 0-.49.07-.74.35-.26.28-.97.95-.97 2.31s.99 2.68 1.13 2.87c.14.19 1.95 2.98 4.74 4.18.66.29 1.18.46 1.58.59.66.21 1.26.18 1.74.11.53-.08 1.66-.68 1.9-1.34.23-.66.23-1.23.16-1.34-.07-.11-.25-.18-.53-.32z"
+            />
+          </svg>
+          <span>Chat on WhatsApp</span>
+        </a>
+
+        <!-- PHONE -->
+        <a
+          href="tel:08104334769"
+          class="flex items-center gap-3 hover:text-blue-200 transition"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="w-6 h-6"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M3 5h2l3 7-1.5 1.5a16 16 0 006.5 6.5L15 18l7 3v2a2 2 0 01-2 2C9.716 25 1 16.284 1 6a2 2 0 012-2z"
+            />
+          </svg>
+          <span>Call: 0810 433 4769</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- LEGAL DISCLAIMER -->
+    <!-- LEGAL DISCLAIMER -->
+    <section class="bg-gray-100 dark:bg-gray-900 py-16">
+      <div class="max-w-4xl mx-auto px-6">
+        <div
+          class="bg-white dark:bg-gray-800 rounded-2xl shadow-lg p-6 md:p-8 transition"
+        >
+          <!-- Header -->
+          <button
+            id="disclaimerToggle"
+            class="w-full flex justify-between items-center text-left"
+          >
+            <div>
+              <h3 class="text-xl font-semibold text-gray-800 dark:text-white">
+                ⚖️ Legal Disclaimer
+              </h3>
+              <p class="text-sm text-gray-500 dark:text-gray-400 mt-1">
+                Important information about our services
+              </p>
+            </div>
+            <span
+              id="toggleIcon"
+              class="text-2xl text-gray-600 dark:text-gray-300 transition-transform duration-300"
+            >
+              +
+            </span>
+          </button>
+
+          <!-- Content -->
+          <div
+            id="disclaimerContent"
+            class="mt-6 max-h-0 overflow-hidden text-gray-600 dark:text-gray-300 leading-relaxed space-y-5 transition-all duration-500"
+          >
+            <p>
+              <strong>Stevi Haven Care</strong> provides non-medical home care
+              and personal support services designed to assist individuals with
+              daily living and general well-being.
+            </p>
+
+            <p>
+              Our caregivers
+              <strong
+                >do not provide medical diagnosis, treatment, medication
+                administration, or clinical procedures</strong
+              >. All medical needs should be handled by qualified healthcare
+              professionals or licensed medical facilities.
+            </p>
+
+            <p>
+              Our services are intended to complement — not replace —
+              professional medical care, hospitals, or licensed healthcare
+              providers. Clients and families are strongly advised to seek
+              medical attention whenever health concerns arise.
+            </p>
+
+            <p>
+              While we take every reasonable step to ensure quality, safety, and
+              professionalism, outcomes may vary depending on individual health
+              conditions, personal circumstances, and environmental factors.
+            </p>
+
+            <p class="text-sm text-gray-500 dark:text-gray-400 italic">
+              By using our services, you acknowledge and accept the terms
+              outlined above.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-900 text-gray-300 py-10 text-center text-sm">
+      <p>📍 Lagos, Nigeria</p>
+      <p>📧 stevihavencare@gmail.com</p>
+      <p class="mt-2">© 2026 Stevi Haven Care</p>
+    </footer>
+
+    <!-- THEME SCRIPT -->
+    <script>
+      const toggleBtn = document.getElementById("themeToggle");
+      const html = document.documentElement;
+
+      // Load saved theme
+      if (localStorage.getItem("theme") === "dark") {
+        html.classList.add("dark");
+        toggleBtn.textContent = "☀️";
+      }
+
+      toggleBtn.addEventListener("click", () => {
+        html.classList.toggle("dark");
+
+        if (html.classList.contains("dark")) {
+          localStorage.setItem("theme", "dark");
+          toggleBtn.textContent = "☀️";
+        } else {
+          localStorage.setItem("theme", "light");
+          toggleBtn.textContent = "🌙";
+        }
+      });
+
+      const disclaimerToggle = document.getElementById("disclaimerToggle");
+      const content = document.getElementById("disclaimerContent");
+      const icon = document.getElementById("toggleIcon");
+
+      disclaimerToggle.addEventListener("click", () => {
+        if (content.style.maxHeight && content.style.maxHeight !== "0px") {
+          // Close
+          content.style.maxHeight = "0";
+        } else {
+          // Open
+          content.style.maxHeight = content.scrollHeight + "px";
+        }
+        icon.classList.toggle("rotate-45");
+      });
+
+      // Animate hero image on page load
+      window.addEventListener("load", () => {
+        const heroImg = document.getElementById("heroImage");
+        heroImg.classList.remove("opacity-0", "translate-y-10");
+        heroImg.classList.add("opacity-100", "translate-y-0");
+      });
+    </script>
+  </body>
+</html>
